@@ -337,8 +337,8 @@ catalogs:
       specifier: 2.3.6
       version: 2.3.6
     hono:
-      specifier: 4.12.14
-      version: 4.12.14
+      specifier: 4.12.16
+      version: 4.12.16
     html-entities:
       specifier: 2.6.0
       version: 2.6.0
@@ -1106,7 +1106,7 @@ importers:
         version: 3.0.0(eslint@10.2.0(jiti@2.6.1))(typescript@6.0.2)
       '@hono/node-server':
         specifier: 'catalog:'
-        version: 1.19.14(hono@4.12.14)
+        version: 1.19.14(hono@4.12.16)
       '@iconify-json/heroicons':
         specifier: 'catalog:'
         version: 1.2.3
@@ -1268,7 +1268,7 @@ importers:
         version: 20.9.0
       hono:
         specifier: 'catalog:'
-        version: 4.12.14
+        version: 4.12.16
       knip:
         specifier: 'catalog:'
         version: 6.4.1(@emnapi/runtime@1.9.1)
@@ -4227,6 +4227,7 @@ packages:
 
   '@ungap/structured-clone@1.3.0':
     resolution: {integrity: sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==}
+    deprecated: Potential CWE-502 - Update to 1.3.1 or higher
 
   '@unpic/core@1.0.3':
     resolution: {integrity: sha512-aum9YNVUGso7MjGLD0Rp/08kywCGLqZ03/q6VQBFFakDBOXWEc8D4kPGcZ8v5wEnGRex3lE+++bOuucBp3KJ/w==}
@@ -5892,8 +5893,8 @@ packages:
     resolution: {integrity: sha512-Ox1pJVrDCyGHMG9CFg1tmrRUMRPRsAWYc/PinY0XzJU4K7y7vjNoLKIQ7BR5UJMCxNN8EM1MNDmHWA/B3aZUuw==}
     engines: {node: '>=6'}
 
-  hono@4.12.14:
-    resolution: {integrity: sha512-am5zfg3yu6sqn5yjKBNqhnTX7Cv+m00ox+7jbaKkrLMRJ4rAdldd1xPd/JzbBWspqaQv6RSTrgFN95EsfhC+7w==}
+  hono@4.12.16:
+    resolution: {integrity: sha512-jN0ZewiNAWSe5khM3EyCmBb250+b40wWbwNILNfEvq84VREWwOIkuUsFONk/3i3nqkz7Oe1PcpM2mwQEK2L9Kg==}
     engines: {node: '>=16.9.0'}
 
   hosted-git-info@9.0.2:
@@ -7160,6 +7161,7 @@ packages:
   react-server-dom-webpack@19.2.5:
     resolution: {integrity: sha512-bYhdd2cZJhXHqyJBoloYaJrn8MrL9Egf3ZZVn0OrIODCCORm2goFD7C+xszf6xgfsSJi0rtgB/ichcuHfkJ4yQ==}
     engines: {node: '>=0.10.0'}
+    deprecated: High Security Vulnerability in React Server Components
     peerDependencies:
       react: ^19.2.5
       react-dom: ^19.2.5
@@ -9225,9 +9227,9 @@ snapshots:
     dependencies:
       react: 19.2.5
 
-  '@hono/node-server@1.19.14(hono@4.12.14)':
+  '@hono/node-server@1.19.14(hono@4.12.16)':
     dependencies:
-      hono: 4.12.14
+      hono: 4.12.16
 
   '@humanfs/core@0.19.1': {}
 
@@ -13292,7 +13294,7 @@ snapshots:
 
   hex-rgb@4.3.0: {}
 
-  hono@4.12.14: {}
+  hono@4.12.16: {}
 
   hosted-git-info@9.0.2:
     dependencies:
