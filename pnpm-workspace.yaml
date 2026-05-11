@@ -124,7 +124,7 @@ catalog:
   '@typescript-eslint/parser': 8.58.2
   '@typescript/native-preview': 7.0.0-dev.20260413.1
   '@vitejs/plugin-react': 6.0.1
-  '@vitejs/plugin-rsc': 0.5.24
+  '@vitejs/plugin-rsc': 0.5.26
   '@vitest/coverage-v8': 4.1.4
   abcjs: 6.6.2
   agentation: 3.0.2
