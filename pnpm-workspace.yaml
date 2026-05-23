@@ -187,7 +187,7 @@ catalog:
   playwright: 1.59.1
   postcss: 8.5.9
   qrcode.react: 4.2.0
-  qs: 6.15.1
+  qs: 6.15.2
   react: 19.2.5
   react-18-input-autosize: 3.0.0
   react-dom: 19.2.5
