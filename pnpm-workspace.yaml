@@ -185,7 +185,7 @@ catalog:
   nuqs: 2.8.9
   pinyin-pro: 3.28.1
   playwright: 1.59.1
-  postcss: 8.5.9
+  postcss: 8.5.10
   qrcode.react: 4.2.0
   qs: 6.15.1
   react: 19.2.5
