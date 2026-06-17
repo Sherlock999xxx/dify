@@ -292,8 +292,8 @@ catalogs:
       specifier: 10.6.0
       version: 10.6.0
     dompurify:
-      specifier: 3.4.7
-      version: 3.4.7
+      specifier: 3.4.9
+      version: 3.4.9
     echarts:
       specifier: 6.1.0
       version: 6.1.0
@@ -1097,7 +1097,7 @@ importers:
         version: 10.6.0
       dompurify:
         specifier: 'catalog:'
-        version: 3.4.7
+        version: 3.4.9
       echarts:
         specifier: 'catalog:'
         version: 6.1.0
@@ -5866,6 +5866,9 @@ packages:
   dompurify@3.4.7:
     resolution: {integrity: sha512-2jBxDJY4RR06tQNy4w5FlFH7kfxsQZlufd0sbv+chfHCxeJwrFw2baUDsSwvBISD4K4RDbd0PTfy3uNXsR6siA==}
 
+  dompurify@3.4.9:
+    resolution: {integrity: sha512-4dPSRMRDqHvs0V4YDFCsaIZo4if5u0xM+llyxiM2fwuZFdKArUBAF3VtI2+n8NKg9P870WMdYk0UhqQNoWXbfQ==}
+
   domutils@3.2.2:
     resolution: {integrity: sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==}
 
@@ -8641,6 +8644,7 @@ packages:
   tsconfck@3.1.6:
     resolution: {integrity: sha512-ks6Vjr/jEw0P1gmOVwutM3B7fWxoWBL2KRDb1JfqGVawBmO5UsvmWOQFGHBPl5yxYz4eERr19E6L7NMv+Fej4w==}
     engines: {node: ^18 || >=20}
+    deprecated: unmaintained
     hasBin: true
     peerDependencies:
       typescript: ^5.0.0
@@ -13366,6 +13370,10 @@ snapshots:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
+  dompurify@3.4.9:
+    optionalDependencies:
+      '@types/trusted-types': 2.0.7
+
   domutils@3.2.2:
     dependencies:
       dom-serializer: 2.0.0
@@ -17388,7 +17396,7 @@ time:
   cron-parser@5.5.0: '2026-01-16T13:14:50.225Z'
   dayjs@1.11.21: '2026-05-26T05:46:12.427Z'
   decimal.js@10.6.0: '2025-07-06T22:50:38.844Z'
-  dompurify@3.4.7: '2026-05-27T11:40:00.501Z'
+  dompurify@3.4.9: '2026-06-10T08:42:40.520Z'
   echarts-for-react@3.0.6: '2026-01-21T04:38:21.243Z'
   echarts@6.1.0: '2026-05-19T17:52:11.076Z'
   elkjs@0.11.1: '2026-03-03T12:21:48.463Z'
